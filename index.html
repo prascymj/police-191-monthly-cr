@@ -50,6 +50,8 @@ td:first-child,th:first-child{text-align:left}
 .sign input{width:100%}
 #printArea{display:none}
 .hide{display:none}
+.trial{display:inline-block;margin:0 0 8px;padding:2px 8px;border:1px solid var(--warn);border-radius:3px;color:var(--warn);font-size:14px;font-weight:600}
+.trialnote{color:var(--warn);margin:0 0 10px}
 @media print{
   @page{size:A4 landscape;margin:10mm}
   body{font-size:11px}
@@ -65,7 +67,9 @@ td:first-child,th:first-child{text-align:left}
 </head>
 <body>
 <main>
+  <span class="trial">ฉบับทดลอง</span>
   <h1>สรุปรายงานการรับแจ้งเหตุ 191 รายเดือน</h1>
+  <p class="trialnote">กติกาการนับอยู่ระหว่างรอศูนย์ 191 ภ.จว.เชียงราย ยืนยัน โปรดตรวจตัวเลขเทียบกับวิธีเดิมก่อนนำไปลงนาม</p>
   <p class="muted">ใส่ไฟล์จากระบบ 191 ของเดือนเดียวกัน 2 ไฟล์ แล้วได้ตารางสรุปรายเดือนแบบเดียวกับที่ลงนามส่งทุกเดือน ไฟล์ถูกอ่านในเครื่องนี้เท่านั้น ไม่มีการส่งข้อมูลออกนอกเครื่อง</p>
 
   <div class="steps">
